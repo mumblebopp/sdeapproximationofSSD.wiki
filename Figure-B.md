@@ -8,4 +8,4 @@ We observe that the non-rounded approximation quickly spreads across the length 
 
 ![](https://github.com/mumblebopp/sdeapproximationofSSD/blob/main/NSS3000_RoundedEvolution.gif)
 
-Taking a closer look at the rounded approximation of the system we see that the peak of the heteroplasmy peaks and then spreads out over time.
+In this figure we see that heteroplasmy increases rapidly in the areas surrounding the origin of the founder mutation. The system does not run for a long enough time to observe a fixation probability.
