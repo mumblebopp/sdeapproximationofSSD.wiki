@@ -10,4 +10,4 @@ The non-rounded approximation spreads quickly and increases to mean heteroplasmy
 
 Taking a closer look at the rounded approximation of the system we see that the peak of the mean heteroplasmy peaks and then spreads out over time.
 
-_Note that all the plots are of mean heteroplasmy against distance in micrometres._
+_Note that all of the animations are of mean heteroplasmy against distance in micrometres._
