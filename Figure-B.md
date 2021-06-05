@@ -9,3 +9,5 @@ We observe that the non-rounded approximation quickly spreads across the length 
 ![](https://github.com/mumblebopp/sdeapproximationofSSD/blob/main/NSS3000_RoundedEvolution.gif)
 
 In this figure we see that heteroplasmy increases rapidly in the areas surrounding the origin of the founder mutation. The system does not run for a long enough time to observe a fixation probability.
+
+_Note that all of the animations are of mean heteroplasmy against distance in micrometres._
