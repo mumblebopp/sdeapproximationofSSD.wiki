@@ -8,6 +8,6 @@ The non-rounded approximation spreads quickly and increases to mean heteroplasmy
 
 ![](https://github.com/mumblebopp/sdeapproximationofSSD/blob/main/NSS75_RoundedEvolution.gif)
 
-Taking a closer look at the rounded approximation of the system we see that the peak of the mean heteroplasmy peaks and then spreads out over time.
+Taking a closer look at the rounded approximation of the system we see that the peak of the mean heteroplasmy fixes and then spreads out over time.
 
 _Note that all of the animations are of mean heteroplasmy against distance in micrometres._
